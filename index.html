@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Tiktok Rose - PUBG Memories Collection | Premium Gaming Portfolio">
+    <meta name="keywords" content="PUBG, Gaming, TikTok, Rose, Memories">
+    <title>Tiktok Rose | PUBG Memories Collection</title>
+    
+    <!-- Google Fonts - Orbitron for gaming feel, Rajdhani for body -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Rajdhani:wght@300;400;500;600;700&family=Teko:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loader" class="loader">
+        <div class="loader-content">
+            <div class="loader-logo">
+                <span class="loader-icon"><i class="fas fa-crosshairs"></i></span>
+            </div>
+            <div class="loader-bar">
+                <div class="loader-progress"></div>
+            </div>
+            <p class="loader-text">Entering the battlefield<span class="dots">...</span></p>
+        </div>
+    </div>
+
+    <!-- Particle Canvas -->
+    <canvas id="particles"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <i class="fas fa-gamepad"></i>
+                <span>Tiktok Rose</span>
+            </a>
+            
+            <div class="nav-menu" id="navMenu">
+                <a href="#home" class="nav-link active">
+                    <i class="fas fa-home"></i> Home
+                </a>
+                <a href="#photos" class="nav-link">
+                    <i class="fas fa-images"></i> Photos
+                </a>
+                <a href="#videos" class="nav-link">
+                    <i class="fas fa-video"></i> Videos
+                </a>
+                <a href="#contact" class="nav-link">
+                    <i class="fas fa-envelope"></i> Contact
+                </a>
+            </div>
+            
+            <button class="hamburger" id="hamburger" aria-label="Toggle Menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+        <div class="hero-bg-effects">
+            <div class="hero-glow glow-1"></div>
+            <div class="hero-glow glow-2"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge animate-fade-down">
+                <i class="fas fa-crown"></i> Premium Collection
+            </div>
+            <h1 class="hero-title animate-fade-up">
+                <span class="title-line">Tiktok</span>
+                <span class="title-line accent">Rose</span>
+            </h1>
+            <p class="hero-subtitle animate-fade-up delay-1">PUBG Memories Collection</p>
+            <p class="hero-description animate-fade-up delay-2">
+                Relive the epic moments, clutch plays, and unforgettable victories
+            </p>
+            <div class="hero-buttons animate-fade-up delay-3">
+                <a href="#photos" class="btn btn-primary">
+                    <i class="fas fa-images"></i> View Gallery
+                </a>
+                <a href="#videos" class="btn btn-secondary">
+                    <i class="fas fa-play"></i> Watch Videos
+                </a>
+            </div>
+            <div class="hero-stats animate-fade-up delay-4">
+                <div class="stat-item">
+                    <span class="stat-number" data-count="9">0</span>
+                    <span class="stat-label">Photos</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-number" data-count="7">0</span>
+                    <span class="stat-label">Videos</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-number" data-count="100">0</span>
+                    <span class="stat-label">Memories</span>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <span>Scroll Down</span>
+        </div>
+    </header>
+
+    <!-- Photos Section -->
+    <section id="photos" class="section photos-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag"><i class="fas fa-camera"></i> Gallery</span>
+                <h2 class="section-title">Epic <span class="accent">Moments</span></h2>
+                <p class="section-subtitle">Screenshots from the battleground</p>
+            </div>
+            
+            <div class="photo-grid" id="photoGrid">
+                <!-- Photos will be loaded dynamically -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Videos Section -->
+    <section id="videos" class="section videos-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag"><i class="fas fa-film"></i> Videos</span>
+                <h2 class="section-title">Victory <span class="accent">Clips</span></h2>
+                <p class="section-subtitle">Watch the action unfold</p>
+            </div>
+            
+            <div class="video-grid" id="videoGrid">
+                <!-- Videos will be loaded dynamically -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag"><i class="fas fa-satellite-dish"></i> Connect</span>
+                <h2 class="section-title">Get In <span class="accent">Touch</span></h2>
+                <p class="section-subtitle">Let's squad up together</p>
+            </div>
+            
+            <div class="contact-cards">
+                <a href="https://www.instagram.com/tiktok_rose03/" target="_blank" class="contact-card instagram">
+                    <div class="contact-icon">
+                        <i class="fab fa-instagram"></i>
+                    </div>
+                    <h3>Instagram</h3>
+                    <p>Follow for more content</p>
+                    <span class="contact-arrow"><i class="fas fa-arrow-right"></i></span>
+                </a>
+                
+                <a href="https://www.facebook.com/aiza.khan.meigui" target="_blank" class="contact-card facebook">
+                    <div class="contact-icon">
+                        <i class="fab fa-facebook-f"></i>
+                    </div>
+                    <h3>Facebook</h3>
+                    <p>Connect with me</p>
+                    <span class="contact-arrow"><i class="fas fa-arrow-right"></i></span>
+                </a>
+                
+                <a href="https://www.tiktok.com/@tiktok_rose003" target="_blank" class="contact-card tiktok">
+                    <div class="contact-icon">
+                        <i class="fab fa-tiktok"></i>
+                    </div>
+                    <h3>TikTok</h3>
+                    <p>Watch short clips</p>
+                    <span class="contact-arrow"><i class="fas fa-arrow-right"></i></span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Photo Lightbox Modal -->
+    <div class="modal" id="photoModal">
+        <div class="modal-overlay"></div>
+        <div class="modal-content photo-modal-content">
+            <button class="modal-close" aria-label="Close">
+                <i class="fas fa-times"></i>
+            </button>
+            <button class="modal-nav modal-prev" aria-label="Previous">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+            <button class="modal-nav modal-next" aria-label="Next">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+            <img src="" alt="Photo" class="modal-image" id="modalImage">
+            <div class="modal-counter">
+                <span id="currentIndex">1</span> / <span id="totalPhotos">9</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Video Modal -->
+    <div class="modal" id="videoModal">
+        <div class="modal-overlay"></div>
+        <div class="modal-content video-modal-content">
+            <button class="modal-close video-modal-close" aria-label="Close">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="video-player-wrapper">
+                <video controls id="modalVideo" class="modal-video" playsinline>
+                    <source src="" type="video/mp4">
+                </video>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contact Modal -->
+    <div class="modal contact-modal" id="contactModal">
+        <div class="modal-overlay"></div>
+        <div class="modal-content contact-modal-content">
+            <button class="modal-close" aria-label="Close">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="contact-modal-header">
+                <i class="fas fa-satellite-dish"></i>
+                <h3>Connect With Me</h3>
+            </div>
+            <div class="contact-modal-buttons">
+                <a href="https://www.instagram.com/tiktok_rose03/" target="_blank" class="contact-btn instagram-btn">
+                    <i class="fab fa-instagram"></i>
+                    <span>Instagram</span>
+                </a>
+                <a href="https://www.facebook.com/aiza.khan.meigui" target="_blank" class="contact-btn facebook-btn">
+                    <i class="fab fa-facebook-f"></i>
+                    <span>Facebook</span>
+                </a>
+                <a href="https://www.tiktok.com/@tiktok_rose003" target="_blank" class="contact-btn tiktok-btn">
+                    <i class="fab fa-tiktok"></i>
+                    <span>TikTok</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Floating Contact Button -->
+    <button class="floating-btn" id="floatingContact" aria-label="Contact Me">
+        <i class="fas fa-comments"></i>
+        <span>Contact Me</span>
+    </button>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <i class="fas fa-gamepad"></i>
+                <span>Tiktok Rose</span>
+            </div>
+            <p class="footer-text">
+                Created with <span class="heart">❤️</span> by <span class="accent">Hilal</span>
+            </p>
+            <p class="footer-year">© <span id="currentYear"></span> All Rights Reserved</p>
+        </div>
+        <div class="footer-decoration">
+            <div class="footer-line"></div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
